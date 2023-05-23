@@ -1,4 +1,4 @@
-package com.garden.junit5sample;
+package com.garden.junit5sample.basic.anno;
 
 
 import org.junit.jupiter.api.DisplayName;

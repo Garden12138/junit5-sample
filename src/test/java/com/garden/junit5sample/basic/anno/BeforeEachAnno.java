@@ -1,4 +1,4 @@
-package com.garden.junit5sample;
+package com.garden.junit5sample.basic.anno;
 
 import lombok.extern.slf4j.Slf4j;
 import org.junit.jupiter.api.BeforeEach;
