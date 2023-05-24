@@ -9,10 +9,6 @@ import java.util.Stack;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-/**
- * mvn clean test -Dgroups="dev,test"
- * mvn clean test -DexcludedGroups="prod"
- */
 @Slf4j
 public class NestedTest {
 
